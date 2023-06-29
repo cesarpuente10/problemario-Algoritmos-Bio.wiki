@@ -1,0 +1,1 @@
+Aqui estarán los tips para el capitulo 1: Problemas sobre _Particle Swarm Optimization_
